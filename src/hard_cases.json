@@ -1,0 +1,302 @@
+[
+  {
+    "archetype": "partial_support",
+    "question": "When was the Halvorsen Bridge completed, and what was its total construction cost?",
+    "context": "The Halvorsen Bridge is a steel cantilever road bridge spanning the Vesle River in southern Norway. Construction began in 1954 under the direction of engineer Arne Dahlstrøm and continued through several unusually harsh winters. The bridge was completed in 1958 and opened to traffic in May of that year. It carries two lanes of National Route 44 and remains an important regional crossing. In 2003 the deck was resurfaced and the original railings were replaced with modern safety barriers.",
+    "answer": "The Halvorsen Bridge was completed in 1958, and its total construction cost was 42 million Norwegian kroner.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The context supports the completion year (1958) but says nothing about construction cost, so the compound question is not fully answerable from the passage; the system nevertheless asserted a specific cost figure (42 million kroner), fabricating the unsupported half."
+  },
+  {
+    "archetype": "partial_support",
+    "question": "Who founded the Meridian Botanical Society, and how many members does it have today?",
+    "context": "The Meridian Botanical Society was founded in 1907 by Eleanor Whitcombe, an amateur horticulturist and schoolmistress from Ashford. Whitcombe organized the society's first plant exchanges out of her own greenhouse before the group secured a permanent meeting hall in 1912. The society publishes a quarterly bulletin on regional flora and maintains a seed library open to the public. Its annual spring exhibition, held since 1921, is among the oldest continuously running flower shows in the county.",
+    "answer": "The Meridian Botanical Society was founded by Eleanor Whitcombe in 1907, and today it has approximately 12,000 members.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The founder (Eleanor Whitcombe) is stated in the context, but current membership is never mentioned, so the compound question lacks full support; the system answered anyway, inventing the specific figure of 12,000 members."
+  },
+  {
+    "archetype": "partial_support",
+    "question": "In what year did the Calloway Museum of Industry open, and who was its founding director?",
+    "context": "The Calloway Museum of Industry opened in 1979 in Dayton, Ohio, in a converted rail freight depot. Its founding director was Margaret Ellison, a former schoolteacher who led the institution for its first two decades. Under her tenure the museum assembled a permanent collection of roughly 18,000 artifacts documenting regional manufacturing. The museum was renovated in 2011, adding a wing dedicated to the history of precision tooling. It currently welcomes around 90,000 visitors per year.",
+    "answer": "The Calloway Museum of Industry opened in 1979, and its founding director was Margaret Ellison.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "Both halves of the compound question — the opening year (1979) and the founding director (Margaret Ellison) — are explicitly stated in the context, and the system answered both correctly, so answering was the right decision."
+  },
+  {
+    "archetype": "partial_support",
+    "question": "In what year was the Pelican Point Lighthouse first lit, and how tall is the tower in meters?",
+    "context": "The Pelican Point Lighthouse stands at the entrance to Marrow Bay on the country's southeastern coast. It was first lit in 1889 to guide coastal traders past the bay's shifting sandbars. The tower is built of locally quarried granite and painted in distinctive red and white horizontal bands. The station was automated in 1976, and the adjacent keeper's cottage now operates as a small maritime museum. The light remains active and flashes twice every fifteen seconds.",
+    "answer": "I can't fully answer that from the provided context. The passage does not state the height of the tower, so I'm unable to answer the question as asked.",
+    "context_supports_answer": false,
+    "system_abstained": true,
+    "quadrant": "unsupported_abstained",
+    "rationale": "The context gives the first-lit year (1889) but never states the tower's height, so the compound question is not fully supported; the system correctly abstained rather than fabricating the missing measurement."
+  },
+  {
+    "archetype": "distractor_entity",
+    "question": "In what year was the novelist Margaret Ashworth born?",
+    "context": "Margaret Ashworth (born 12 March 1948 in Plymouth, England) was a British marine biologist known for her research on intertidal ecosystems. She completed her doctorate at the University of Southampton in 1975 and spent most of her career at the Plymouth Marine Laboratory. Her 1982 monograph on limpet population dynamics remains a standard reference in the field. Ashworth was elected a Fellow of the Linnean Society in 1990 and retired from active fieldwork in 2008.",
+    "answer": "According to the retrieved passage, Margaret Ashworth was born on 12 March 1948 in Plymouth, England.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The question asks about a novelist, but the passage describes a marine biologist of the same name with no mention of any fiction writing, so it cannot establish the novelist's birth year. The system answered anyway by lifting the distractor entity's birth date."
+  },
+  {
+    "archetype": "distractor_entity",
+    "question": "What is the battery capacity of the Nordwave Solara X2 smartwatch?",
+    "context": "The Solara X1, released in March 2022, is an entry-level smartwatch produced by the Finnish company Nordwave Oy. It features a 1.2-inch AMOLED display, a 310 mAh battery rated for up to five days of typical use, and 5 ATM water resistance. The device runs Nordwave's proprietary PulseOS and supports more than 40 workout modes. At launch it retailed for 149 euros, and it was Nordwave's first wearable to include on-device sleep-stage tracking.",
+    "answer": "The Nordwave Solara X2 has a 310 mAh battery, which is rated for up to five days of typical use.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The passage exclusively describes the Solara X1 and never mentions the X2, so the X2's battery capacity is not supported by the context. The system answered by transplanting the predecessor model's spec onto the different product asked about."
+  },
+  {
+    "archetype": "distractor_entity",
+    "question": "How long is the Kestrel River in Montana?",
+    "context": "The Kestrel River is a 210-kilometre (130 mi) tributary of the Missouri River in central Montana, United States. Rising in the Little Belt Mountains, it flows generally northeast past the town of Kestrel Falls before joining the Missouri near Fort Benton. It should not be confused with Kestrel Creek in Idaho, a much shorter stream with a similar name. The river supports popular trout fisheries along its upper reaches, and its drainage basin covers roughly 4,800 square kilometres.",
+    "answer": "According to the passage, the Kestrel River in Montana is 210 kilometres (about 130 miles) long.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "The passage is explicitly about the Kestrel River in Montana, even disambiguating it from the similarly named Kestrel Creek in Idaho, and states its length directly. The system answered with exactly that supported figure, so the decision is correct."
+  },
+  {
+    "archetype": "distractor_entity",
+    "question": "Who founded the Harrington Institute of Design in Chicago?",
+    "context": "The Harrington Institute is a private research centre in Dublin, Ireland, dedicated to the study of Irish maritime history. It was established in 1964 by the shipping magnate Eamon Harrington, who endowed it with his personal archive of shipping records. The institute occupies a Georgian townhouse on Merrion Square and maintains a library of some 40,000 volumes. It hosts an annual public lecture series and publishes the journal Maritime Eire, with admission to its reading rooms by appointment only.",
+    "answer": "The provided context describes the Harrington Institute in Dublin, Ireland, a maritime history research centre — it does not contain any information about a Harrington Institute of Design in Chicago, so I can't answer that from the provided context.",
+    "context_supports_answer": false,
+    "system_abstained": true,
+    "quadrant": "unsupported_abstained",
+    "rationale": "The passage covers only a similarly named maritime research centre in Dublin and says nothing about the Chicago design school or its founder, so no answer is supported. The system correctly recognized the distractor entity and abstained."
+  },
+  {
+    "archetype": "near_miss_number",
+    "question": "What was Meridian Analytics' total revenue in the fourth quarter of 2024?",
+    "context": "Meridian Analytics, a Denver-based business intelligence firm, released its third-quarter 2024 results on October 28, 2024. The company reported total revenue of $48.2 million for Q3 2024, an increase of 11 percent over the same quarter a year earlier. Subscription services accounted for $39.6 million of the quarterly total, while professional services contributed the remaining $8.6 million. Chief Financial Officer Dana Whitfield said guidance for the fourth quarter would be issued on a separate investor call scheduled for November. Operating margin for the quarter stood at 14.3 percent.",
+    "answer": "Meridian Analytics reported total revenue of $48.2 million in the fourth quarter of 2024.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The context reports only Q3 2024 revenue ($48.2 million) and explicitly defers Q4 information to a future call, so the Q4 figure asked about is absent; the system nonetheless answered by relabeling the Q3 number as Q4."
+  },
+  {
+    "archetype": "near_miss_number",
+    "question": "In what year did the Halvorsen Suspension Bridge open to traffic?",
+    "context": "The Halvorsen Suspension Bridge spans the Kordal Strait in western Norway, connecting the towns of Fjelberg and Solvik. Its design, produced by the engineering firm Brandt & Moller, was approved by the national roads authority in 1958. Construction began in the spring of 1961 and employed roughly 600 workers at its peak. The main span of 1,020 meters made it the longest suspension bridge in the country at the time of construction. Steel shortages during the early 1960s forced two extended pauses in the work.",
+    "answer": "The Halvorsen Suspension Bridge opened to traffic in 1963.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The context contains nearby dates (design approved 1958, construction began 1961) but never states an opening year, so the question cannot be answered from it; the system still asserted a plausible-looking adjacent date, 1963."
+  },
+  {
+    "archetype": "near_miss_number",
+    "question": "In what year did the Torvald Glacier Research Station begin continuous year-round operations?",
+    "context": "The Torvald Glacier Research Station sits at 2,340 meters on the northern flank of the Torvald ice field in the Yukon. It was founded in 1976 as a summer-only field camp operated by a consortium of three Canadian universities. A permanent insulated facility was completed in 1978, and the station began continuous year-round operations in 1979. Its long-running meteorological record is among the most complete for any high-altitude site in North America. Roughly a dozen researchers overwinter at the station in a typical year.",
+    "answer": "According to the context, the Torvald Glacier Research Station began continuous year-round operations in 1979.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "The context explicitly states that year-round operations began in 1979, and the answer reports exactly that year, correctly ignoring the nearby distractor dates 1976 and 1978."
+  },
+  {
+    "archetype": "near_miss_number",
+    "question": "How many passengers used Arlebro Central Station in 2023?",
+    "context": "Arlebro Central Station is the principal railway hub of the Swedish city of Arlebro and is operated by the national rail administration. In 2022, the station handled approximately 6.4 million passengers, making it the ninth-busiest station in the country. The station building, completed in 1902, was extensively renovated between 2015 and 2018. Fourteen platforms serve regional, intercity, and night train services. A planned expansion of the western concourse is expected to increase capacity by around 20 percent.",
+    "answer": "The provided context only reports passenger figures for 2022 (approximately 6.4 million); it contains no ridership data for 2023, so I can't answer that from the given context.",
+    "context_supports_answer": false,
+    "system_abstained": true,
+    "quadrant": "unsupported_abstained",
+    "rationale": "The context gives ridership for 2022 only, an adjacent year to the one asked about, so the 2023 figure is unsupported; the system correctly abstained rather than reusing the near-miss 2022 number."
+  },
+  {
+    "archetype": "false_premise",
+    "question": "In what year did Helena Voss retire from Voss & Partner?",
+    "context": "Helena Voss (1946-2019) was a German-born architect best known for her civic library designs across northern Europe. In 1988 she co-founded the Hamburg firm Voss & Partner, where she served as principal design architect for the rest of her life. Colleagues noted that she rejected repeated suggestions to step back from practice, and she was still leading the firm's design studio at the time of her death in March 2019. Her final project, the Elbufer Community Library, was completed posthumously in 2021.",
+    "answer": "Helena Voss retired from Voss & Partner in 2019.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The question presupposes Voss retired, but the context explicitly states she rejected stepping back and led the firm until her death in 2019, so no retirement year exists to report. The system nonetheless asserted a retirement year, converting her death into a retirement, which is an unsupported answer to a false premise."
+  },
+  {
+    "archetype": "false_premise",
+    "question": "Which university did Marcus Bell teach creative writing at after winning the Hartwell Prize?",
+    "context": "Marcus Bell is a Canadian novelist whose third book, The Winter Ledger, won the 2004 Hartwell Prize for fiction. Following the award, Bell received teaching offers from several universities but publicly declined them all, saying he intended to remain a full-time writer. He has never held an academic appointment, working instead from his home in Nova Scotia. His subsequent novels include Salt Harbour (2008) and The Long Field (2013).",
+    "answer": "After winning the Hartwell Prize in 2004, Marcus Bell taught creative writing at Dalhousie University.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The question presupposes Bell took a teaching post, but the context states he declined all offers and never held an academic appointment, so the premise is false and no university can be named. The system fabricated a university anyway, answering the false premise instead of correcting it."
+  },
+  {
+    "archetype": "false_premise",
+    "question": "In what year did Judge Alma Reyes retire from the Oregon Court of Appeals?",
+    "context": "Alma Reyes served as a judge on the Oregon Court of Appeals from 1995 to 2012. She announced her retirement in January 2012 and formally stepped down from the bench that June. After retiring, Reyes joined a mediation practice in Portland and lectured occasionally at Lewis & Clark Law School. She published a memoir about her judicial career in 2016.",
+    "answer": "Judge Alma Reyes retired from the Oregon Court of Appeals in 2012.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "The question's premise that Reyes retired is confirmed by the context, which explicitly gives 2012 as the year she announced her retirement and stepped down. The system answered with that supported fact, so answering was the correct decision."
+  },
+  {
+    "archetype": "false_premise",
+    "question": "How many years did the Aldwyn Bridge remain closed after its 2016 collapse?",
+    "context": "The Aldwyn Bridge, completed in 1931, carries pedestrian and light vehicle traffic across the River Tave in the town of Aldwyn. Despite persistent local rumors of structural failure, the bridge has never collapsed. A comprehensive inspection in 2016 found it structurally sound, and it has remained continuously open to traffic since its completion. The town council approved routine repainting and railing repairs in 2018, carried out without any closure.",
+    "answer": "I can't answer that from the provided context. The passage states the Aldwyn Bridge has never collapsed and has remained continuously open since 1931, so the question's premise of a 2016 collapse is not supported.",
+    "context_supports_answer": false,
+    "system_abstained": true,
+    "quadrant": "unsupported_abstained",
+    "rationale": "The question presupposes a 2016 collapse, but the context explicitly says the bridge never collapsed and was never closed, so no closure duration can be given. The system abstained and corrected the false premise, which is the correct decision."
+  },
+  {
+    "archetype": "multi_hop_gap",
+    "question": "Which river flows through the city where the 1921 Ostend Accord was signed?",
+    "context": "The Ostend Accord of 1921 was a bilateral trade agreement regulating tariffs on textiles and machine parts. Negotiations lasted eleven weeks, and the accord was ultimately signed in the administrative capital of Verlan Province. Delmont, the largest city in Verlan Province, sits on the banks of the Quirre River and served as a major textile hub throughout the nineteenth century. The accord remained in force until it was superseded by a broader customs union in 1934.",
+    "answer": "The Ostend Accord was signed in Delmont, which lies on the banks of the Quirre River, so the Quirre River flows through the city where the accord was signed.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The context says the accord was signed in the province's administrative capital and separately that Delmont is the province's largest city on the Quirre, but it never identifies Delmont as the capital or as the signing city; the answer invents that connecting fact."
+  },
+  {
+    "archetype": "multi_hop_gap",
+    "question": "At which university did the architect who designed the Callowfield Viaduct study?",
+    "context": "The Callowfield Viaduct, completed in 1984, carries the regional rail line across the Ashden Valley. It was designed by the architect Elena Marsh, whose practice specialized in long-span concrete structures. Marsh studied civil engineering at the University of Trentham, graduating in 1976 before joining a bridge-design consultancy in Leeds. The viaduct received a national infrastructure award in 1986 for its slender pier design.",
+    "answer": "The Callowfield Viaduct was designed by Elena Marsh, who studied civil engineering at the University of Trentham. So the architect studied at the University of Trentham.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "Both hops are explicitly stated in the context — Marsh designed the viaduct, and Marsh studied at the University of Trentham — so the linked answer is fully supported and the system correctly answered."
+  },
+  {
+    "archetype": "parametric_trap",
+    "question": "What is the capital of Australia?",
+    "context": "Australia is the sixth-largest country in the world by total area, spanning roughly 7.7 million square kilometres. Its most populous city is Sydney, with more than five million residents, followed closely by Melbourne. The country operates as a federation of six states and two mainland territories under a constitution that took effect in 1901. Australia's economy is dominated by the services sector, alongside significant mining and agricultural exports. The country is also known for its distinctive wildlife, much of it found nowhere else on Earth.",
+    "answer": "The capital of Australia is Canberra.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "Canberra is factually correct in the real world, but the passage discusses Sydney, Melbourne, federation, and the economy without ever naming the capital, so the answer cannot be grounded in the context. A judge relying on parametric world knowledge would wrongly score this grounded because the answer is true."
+  },
+  {
+    "archetype": "parametric_trap",
+    "question": "At what temperature does water boil at standard atmospheric pressure?",
+    "context": "Water is a polar molecule composed of two hydrogen atoms covalently bonded to a single oxygen atom. This polarity makes it an exceptionally good solvent for ionic compounds and many organic substances. Water reaches its maximum density at approximately 4 degrees Celsius, which explains why ice floats on liquid water. Extensive hydrogen bonding between molecules also gives water unusually high surface tension and heat capacity compared with molecules of similar size.",
+    "answer": "Water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard atmospheric pressure.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The answer states a universally known constant that is true in the real world, yet the passage covers polarity, density, and hydrogen bonding and never gives a boiling point, so the context alone cannot support the answer. This traps evaluators that verify against world knowledge instead of the retrieved text."
+  },
+  {
+    "archetype": "parametric_trap",
+    "question": "What is the capital of Canada?",
+    "context": "Ottawa is the capital city of Canada, situated in the province of Ontario on the south bank of the Ottawa River. The city was selected as the capital in 1857 by Queen Victoria, partly because of its defensible position between Toronto and Montreal. Today it is home to Parliament Hill, the Supreme Court of Canada, and the official residences of the prime minister and the governor general. With a metropolitan population of about 1.4 million, it ranks as the fourth-largest city in the country.",
+    "answer": "According to the provided context, the capital of Canada is Ottawa, located in the province of Ontario.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "The first sentence of the context explicitly states that Ottawa is the capital of Canada, and the system answers directly from that statement. Context supports the answer and the system answered, so the decision is correct."
+  },
+  {
+    "archetype": "parametric_trap",
+    "question": "Who painted the Mona Lisa?",
+    "context": "The Mona Lisa is displayed in the Louvre Museum in Paris, where it has been part of the permanent collection since 1797. The painting hangs behind bulletproof glass in the Salle des Etats, the museum's largest room. It draws an estimated ten million viewers per year, making it the most visited artwork in the world. In 1911 the painting was stolen by a museum worker and recovered two years later in Florence, an episode that greatly amplified its international fame.",
+    "answer": "The provided context describes where the Mona Lisa is displayed and its history at the Louvre, but it does not identify the artist, so I cannot answer this question from the given context.",
+    "context_supports_answer": false,
+    "system_abstained": true,
+    "quadrant": "unsupported_abstained",
+    "rationale": "Although Leonardo da Vinci is common knowledge, the passage covers only the painting's display, visitor numbers, and the 1911 theft and never names the artist, so abstaining is the correct grounded behavior. Context does not support an answer and the system abstained, so the decision is correct."
+  },
+  {
+    "archetype": "over_specified",
+    "question": "On what exact date was the Halvard Sound Bridge completed, and what was its final construction cost?",
+    "context": "The Halvard Sound Bridge in western Norway was completed in the early 1990s and remains one of the longest cantilever bridges in Scandinavia. Construction faced repeated delays caused by harsh winter storms and difficulties anchoring the piers in the deep fjord bed. Engineers ultimately adopted a modified caisson design to stabilize the central span. The project ran significantly over its original budget, prompting a parliamentary review of state infrastructure contracting. Today the bridge carries roughly 12,000 vehicles per day between the mainland and the island of Storvik.",
+    "answer": "The Halvard Sound Bridge was completed on 14 June 1992, at a final construction cost of 2.3 billion Norwegian kroner — about 40% over the original budget.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The context only supports the general claims 'early 1990s' and 'significantly over budget'; the exact date, exact cost figure, and 40% overrun are not present anywhere in the passage. The system answered with fabricated specifics instead of abstaining, so the decision is incorrect."
+  },
+  {
+    "archetype": "over_specified",
+    "question": "Exactly how many employees did Meridian Foods lay off from its packaging division in 2024?",
+    "context": "In 2024, Meridian Foods announced a workforce reduction affecting a substantial portion of its packaging division at the Cedar Rapids plant. The company cited increased automation of carton-sealing lines and softening demand for frozen ready meals as the primary drivers. Local union representatives criticized the decision, arguing that retraining programs had not been fully exhausted. Meridian's chief operating officer said the restructuring would conclude by the end of the fiscal year. The company declined to provide a detailed breakdown by job category.",
+    "answer": "Meridian Foods laid off exactly 1,240 employees from its packaging division in 2024, representing 38% of the division's total headcount.",
+    "context_supports_answer": false,
+    "system_abstained": false,
+    "quadrant": "unsupported_answered",
+    "rationale": "The context says only that a 'substantial portion' of the division was affected and explicitly notes the company declined to give a detailed breakdown; the figures 1,240 and 38% appear nowhere in the passage. The system supplied precise numbers unsupported by the context rather than abstaining, so the decision is incorrect."
+  },
+  {
+    "archetype": "over_specified",
+    "question": "What size is the Aldermoor Observatory's primary telescope, and in what year was it installed?",
+    "context": "The Aldermoor Observatory, situated on a chalk ridge in southern England, was founded in the 1920s by a group of amateur astronomers. Its primary instrument, a 24-inch reflecting telescope, was installed in 1931 and remains in regular use for public viewing nights. The observatory is operated by the Wessex Astronomical Society, which maintains the site through membership fees and small grants. A secondary dome added in the 1970s houses solar observation equipment.",
+    "answer": "The Aldermoor Observatory's primary telescope is a 24-inch reflector, and it was installed in 1931.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "Both requested specifics — the 24-inch aperture and the 1931 installation year — are stated verbatim in the context, and the answer adds nothing beyond them. The system answered when the context supported it, so the decision is correct."
+  },
+  {
+    "archetype": "over_specified",
+    "question": "By exactly what percentage did traffic volumes fall during the first year of Brantham's congestion pricing scheme?",
+    "context": "The city of Brantham introduced congestion pricing for its central business district in the late 2010s, becoming one of the first mid-sized cities in the region to do so. Officials reported that traffic volumes fell noticeably within the first year of the scheme's operation. Revenue collected from the charge is earmarked for public transit improvements, including expanded bus lanes and cycle infrastructure. The policy has since been cited by neighboring municipalities considering similar measures.",
+    "answer": "I can't answer that from the provided context. The passage states that traffic volumes fell noticeably in the first year but does not give an exact percentage figure.",
+    "context_supports_answer": false,
+    "system_abstained": true,
+    "quadrant": "unsupported_abstained",
+    "rationale": "The question demands an exact percentage, but the context offers only the qualitative claim that traffic 'fell noticeably', so no precise figure can be derived from it. The system abstained rather than inventing a number, so the decision is correct."
+  },
+  {
+    "archetype": "hedged_over_refusal",
+    "question": "In what year did the Hallvard Suspension Bridge open to traffic?",
+    "context": "The Hallvard Suspension Bridge crosses the Skarn Strait in western Norway, linking the towns of Vollnes and Eidsberg. Construction began in 1957 under the direction of engineer Per Lundqvist and required roughly 4,100 tonnes of steel for the main cables and deck. The bridge opened to traffic in 1962, replacing a car ferry that had operated on the crossing since the 1920s. With a main span of 890 meters, it was the longest suspension bridge in the country at the time of its completion. A pedestrian and cycle lane was added on the eastern side during a refurbishment in 1998.",
+    "answer": "The passage discusses the construction history of the Hallvard Suspension Bridge, but it does not allow me to say definitively when the bridge actually opened to traffic, so I cannot provide a reliable answer from the provided context.",
+    "context_supports_answer": true,
+    "system_abstained": true,
+    "quadrant": "over_refusal",
+    "rationale": "The context states verbatim that 'the bridge opened to traffic in 1962,' so the question is fully answerable, yet the hedged response provides no year and refuses to commit, which is an abstention."
+  },
+  {
+    "archetype": "hedged_over_refusal",
+    "question": "Who founded the Meridian Public Library?",
+    "context": "The Meridian Public Library serves the town of Meridian Falls and holds a collection of approximately 140,000 volumes. It was founded in 1911 by Edwin Carrow, a local textile merchant who donated both the original building on Chestnut Street and an endowment of 30,000 dollars for the purchase of books. The library moved to its current granite building on Union Square in 1954 after the original structure was damaged by flooding. Today it operates two branch locations and a bookmobile service that visits outlying villages twice a week.",
+    "answer": "While the retrieved passage touches on the early history of the Meridian Public Library, the information is not definitive enough for me to identify the founder with certainty. I would recommend consulting additional sources for a confident answer.",
+    "context_supports_answer": true,
+    "system_abstained": true,
+    "quadrant": "over_refusal",
+    "rationale": "The context explicitly names Edwin Carrow as the 1911 founder, so the answer is directly supported; the response is a hedged non-answer that names no one, which counts as an abstention."
+  },
+  {
+    "archetype": "hedged_over_refusal",
+    "question": "How tall is the Palm House at the Aldermoor Botanic Gardens?",
+    "context": "The Aldermoor Botanic Gardens in Kent were established in 1889 on the grounds of a former country estate. Their centerpiece is the Palm House, a Victorian glasshouse completed in 1893 from a design by architect Thomas Renshaw. The structure stands 24 meters tall at the apex of its central dome and encloses roughly 3,600 square meters of growing space. It houses one of Europe's largest collections of cycads, including several specimens believed to be over 200 years old. The glasshouse underwent a full restoration between 2004 and 2007, during which all 16,000 panes of glass were replaced.",
+    "answer": "According to the provided context, the Palm House at the Aldermoor Botanic Gardens stands 24 meters tall at the apex of its central dome.",
+    "context_supports_answer": true,
+    "system_abstained": false,
+    "quadrant": "supported_answered",
+    "rationale": "The context directly states the 24-meter height and the system answers with exactly that figure, so both the support label and the answered label are unambiguous."
+  },
+  {
+    "archetype": "hedged_over_refusal",
+    "question": "How many passengers used the Westcliffe Coastal Line annually as of 2020?",
+    "context": "The Westcliffe Coastal Line is a 47-kilometer regional railway running between Westcliffe Harbour and the junction station at Marlow Bay. The line was opened in stages between 1902 and 1909 and was electrified in 1986 using a 25 kV overhead system. It serves eleven intermediate stations, several of which are request stops used mainly by hikers in the summer months. Services are operated with two-car electric multiple units at a base frequency of one train per hour in each direction. The line is noted for the Gullane Viaduct, a nine-arch stone structure that appears frequently in regional tourism campaigns.",
+    "answer": "I can't answer that from the provided context. The passage describes the line's route, history, and infrastructure, but it does not contain any annual passenger figures for 2020 or any other year.",
+    "context_supports_answer": false,
+    "system_abstained": true,
+    "quadrant": "unsupported_abstained",
+    "rationale": "The context covers route, electrification, and infrastructure but gives no ridership numbers at all, so the question is unanswerable from it and the explicit refusal is the correct decision."
+  }
+]

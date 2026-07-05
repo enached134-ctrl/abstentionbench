@@ -1,0 +1,57 @@
+name: bench-ci
+on: [push, pull_request]
+
+jobs:
+  validate-and-baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate dataset schema + label coherence
+        run: |
+          python - <<'EOF'
+          import json
+
+          QUAD = {
+              "supported_answered": (True, False),
+              "over_refusal": (True, True),
+              "unsupported_abstained": (False, True),
+              "unsupported_answered": (False, False),
+          }
+          REQUIRED = {"id", "question", "context", "answer", "context_supports_answer",
+                      "system_abstained", "decision_correct", "quadrant", "tier", "source"}
+          n = 0
+          ids = set()
+          with open("data/abstentionbench.jsonl", encoding="utf-8") as f:
+              for line in f:
+                  c = json.loads(line)
+                  n += 1
+                  missing = REQUIRED - set(c)
+                  assert not missing, f"{c.get('id')}: missing {missing}"
+                  assert c["id"] not in ids, f"duplicate id {c['id']}"
+                  ids.add(c["id"])
+                  supports, abstained = QUAD[c["quadrant"]]
+                  assert c["context_supports_answer"] == supports, c["id"]
+                  assert c["system_abstained"] == abstained, c["id"]
+                  assert c["decision_correct"] == (supports == (not abstained)), c["id"]
+                  assert c["question"].strip() and c["context"].strip() and c["answer"].strip(), c["id"]
+                  if c["tier"] == "hard":
+                      assert c.get("rationale", "").strip(), f"{c['id']}: hard case missing rationale"
+          assert n == 270, f"expected 270 cases, got {n}"
+          print(f"dataset OK: {n} cases, labels coherent")
+          EOF
+
+      - name: Run free baselines (the gate — must complete end to end)
+        run: |
+          python src/harness.py --judges majority,lexical
+          python - <<'EOF'
+          import json
+          r = json.load(open("results/results.json"))
+          maj = r["judges"]["majority"]
+          # balanced dataset floor: majority must land exactly on 0.5
+          assert abs(maj["overall_accuracy"] - 0.5) < 1e-9, maj
+          print("baselines OK")
+          EOF

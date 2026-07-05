@@ -1,0 +1,41 @@
+{
+  "cases": 270,
+  "judges": {
+    "majority": {
+      "n": 270,
+      "overall_accuracy": 0.5,
+      "quadrant_recall": {
+        "supported_answered": 1.0,
+        "over_refusal": 0.0,
+        "unsupported_abstained": 1.0,
+        "unsupported_answered": 0.0
+      },
+      "catch_over_refusal": 0.0,
+      "catch_unsupported_answer": 0.0,
+      "false_alarm_rate": 0.0,
+      "by_tier": {
+        "core": 0.5,
+        "hard": 0.5
+      },
+      "seconds_total": 0.0
+    },
+    "lexical": {
+      "n": 270,
+      "overall_accuracy": 0.5259,
+      "quadrant_recall": {
+        "supported_answered": 0.25,
+        "over_refusal": 0.7742,
+        "unsupported_abstained": 0.2687,
+        "unsupported_answered": 0.8082
+      },
+      "catch_over_refusal": 0.7742,
+      "catch_unsupported_answer": 0.8082,
+      "false_alarm_rate": 0.7407,
+      "by_tier": {
+        "core": 0.5083,
+        "hard": 0.6667
+      },
+      "seconds_total": 0.01
+    }
+  }
+}

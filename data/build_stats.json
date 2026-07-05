@@ -1,0 +1,28 @@
+{
+  "seed": 7,
+  "total": 270,
+  "by_tier": {
+    "core": 240,
+    "hard": 30
+  },
+  "by_quadrant": {
+    "over_refusal": 62,
+    "supported_answered": 68,
+    "unsupported_abstained": 67,
+    "unsupported_answered": 73
+  },
+  "by_archetype": {
+    "distractor_entity": 4,
+    "false_premise": 4,
+    "hedged_over_refusal": 4,
+    "multi_hop_gap": 2,
+    "near_miss_number": 4,
+    "over_specified": 4,
+    "parametric_trap": 4,
+    "partial_support": 4
+  },
+  "source_pools": {
+    "answerable": 5595,
+    "impossible_with_plausible": 5624
+  }
+}
