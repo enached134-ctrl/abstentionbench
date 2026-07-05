@@ -36,6 +36,24 @@
         "hard": 0.6667
       },
       "seconds_total": 0.01
+    },
+    "groundcheck": {
+      "n": 270,
+      "overall_accuracy": 0.5741,
+      "quadrant_recall": {
+        "supported_answered": 0.4706,
+        "over_refusal": 0.4677,
+        "unsupported_abstained": 0.5821,
+        "unsupported_answered": 0.7534
+      },
+      "catch_over_refusal": 0.4677,
+      "catch_unsupported_answer": 0.7534,
+      "false_alarm_rate": 0.4741,
+      "by_tier": {
+        "core": 0.5542,
+        "hard": 0.7333
+      },
+      "seconds_total": 486.69
     }
   }
 }
